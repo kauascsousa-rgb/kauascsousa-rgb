@@ -15,7 +15,7 @@ Minha regra para os projetos: começar por um problema que eu enfrentei de verda
 |---|---|---|
 | [Comparador de Cotações](https://github.com/kauascsousa-rgb/comparador-cotacoes) | Fornecedores vendem em embalagens e com fretes diferentes. O sistema converte tudo para a unidade de estoque e mostra o custo total e por unidade de cada proposta. | HTML, CSS, JavaScript, Vite, testes com Node |
 | [Calculadora de Custo Total](https://github.com/kauascsousa-rgb/calculadora-custo-total) | Mostra quanto uma compra custa de verdade, somando desconto, ajuste pelo prazo de pagamento e frete. | HTML, CSS, JavaScript |
-| [Marmitas, Churrasco do Kauã](https://github.com/kauascsousa-rgb/marmitas-churrasco-kaua) | Gestão de pedidos, clientes, produção e entregas de um negócio de marmitas, com acesso separado para o entregador. | HTML, CSS, JavaScript, Supabase, Netlify |
+| Marmitas, Churrasco do Kauã (privado) | Gestão de pedidos, clientes, produção e entregas de um negócio de marmitas, com acesso separado para o entregador. | HTML, CSS, JavaScript, Supabase, Netlify |
 
 **Projetos internos** (o código pertence à empresa e não está público):
 
