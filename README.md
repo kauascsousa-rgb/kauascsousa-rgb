@@ -3,7 +3,7 @@
 **Analista de Compras | Suprimentos, dados e ferramentas que resolvem problema de compras**
 Anápolis, Goiás
 
-Trabalho com compras e suprimentos há cerca de oito anos, na indústria, no agronegócio e na distribuição. Hoje sou Analista de Compras na Viniltec Piscinas. Uso este GitHub para guardar as ferramentas que crio para o dia a dia de compras: comparar propostas, calcular o custo real de uma compra e organizar processos que costumam viver em planilhas soltas.
+Trabalho com compras e suprimentos há cerca de oito anos, na indústria, no agronegócio e na distribuição. Uso este GitHub para guardar as ferramentas que crio para o dia a dia de compras: comparar propostas, calcular o custo real de uma compra e organizar processos que costumam viver em planilhas soltas.
 
 Minha regra para os projetos: começar por um problema que eu enfrentei de verdade no trabalho e só depois escolher a tecnologia.
 
